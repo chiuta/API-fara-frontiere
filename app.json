@@ -3,7 +3,7 @@
   "slug": "api-fara-frontiere",
   "name": "API fără frontiere — stație de recepție",
   "version": "2.1.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Un singur fișier HTML, zeci de semnale din lumea largă: API-uri publice, fără cont, fără telemetrie, fără server propriu.",
   "egress": [
     {
@@ -428,8 +428,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 900039,
-  "sha256": "f284baa9a4fcc5abc6e702ebda526df72d5d1d6d526ab1bc09d7b99f29efea18",
+  "sizeBytes": 900096,
+  "sha256": "713ffd90e6cd3fa1949bbc15c286256fb8380e6ff59bd2955dcc163e8bc1be26",
   "csp": {
     "present": true,
     "directives": {
@@ -442,7 +442,8 @@
       "manifest-src": "'self'",
       "img-src": "'self' data: https://cataas.com https://images.dog.ceo https://www.artic.edu https://covers.openlibrary.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://raw.githubusercontent.com https://avatars.githubusercontent.com https://api.qrserver.com https://ghibliapi.vercel.app https://image.tmdb.org https://randomfox.ca https://archive.org https://*.archive.org https://rickandmortyapi.com https://*.mzstatic.com https://static.tvmaze.com https://upload.wikimedia.org https://apod.nasa.gov https://images-assets.nasa.gov https://flagcdn.com https://randomuser.me https://www.themealdb.com https://www.thecocktaildb.com https://deckofcardsapi.com https://images.metmuseum.org",
       "connect-src": "'self' https://api.open-meteo.com https://geocoding-api.open-meteo.com https://air-quality-api.open-meteo.com https://api.sunrise-sunset.org https://api.nasa.gov https://api.wheretheiss.at https://api.open-notify.org https://api.spacexdata.com https://dog.ceo https://catfact.ninja https://randomfox.ca https://api.artic.edu https://collectionapi.metmuseum.org https://openlibrary.org https://ghibliapi.vercel.app https://api.tvmaze.com https://rickandmortyapi.com https://pokeapi.co https://deckofcardsapi.com https://itunes.apple.com https://www.themealdb.com https://www.thecocktaildb.com https://world.openfoodfacts.org https://api.frankfurter.dev https://api.coingecko.com https://api.vatcomply.com https://restcountries.com https://date.nager.at https://api.dictionaryapi.dev https://ro.wikipedia.org https://en.wikipedia.org https://numbersapi.com https://opentdb.com https://v2.jokeapi.dev https://api.chucknorris.io https://api.adviceslip.com https://api.pwnedpasswords.com https://api.fda.gov https://disease.sh https://api.genderize.io https://api.agify.io https://api.nationalize.io https://randomuser.me https://api.github.com https://hacker-news.firebaseio.com https://vpic.nhtsa.dot.gov https://universities.hipolabs.com https://ipapi.co",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self' https://api.open-meteo.com https://geocoding-api.open-meteo.com https://air-quality-api.open-meteo.com https://api.sunrise-sunset.org https://api.nasa.gov https://api.wheretheiss.at https://api.open-notify.org https://api.spacexdata.com https://dog.ceo https://catfact.ninja https://randomfox.ca https://api.artic.edu https://collectionapi.metmuseum.org https://openlibrary.org https://ghibliapi.vercel.app https://api.tvmaze.com https://rickandmortyapi.com https://pokeapi.co https://deckofcardsapi.com https://itunes.apple.com https://www.themealdb.com https://www.thecocktaildb.com https://world.openfoodfacts.org https://api.frankfurter.dev https://api.coingecko.com https://api.vatcomply.com https://restcountries.com https://date.nager.at https://api.dictionaryapi.dev https://ro.wikipedia.org https://en.wikipedia.org https://numbersapi.com https://opentdb.com https://v2.jokeapi.dev https://api.chucknorris.io https://api.adviceslip.com https://api.pwnedpasswords.com https://api.fda.gov https://disease.sh https://api.genderize.io https://api.agify.io https://api.nationalize.io https://randomuser.me https://api.github.com https://hacker-news.firebaseio.com https://vpic.nhtsa.dot.gov https://universities.hipolabs.com https://ipapi.co"
