@@ -98,7 +98,7 @@ Lade `index.html` herunter und öffne sie im Browser. Die Oberfläche startet oh
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Autor
 
@@ -106,4 +106,4 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-API fără frontiere ist ein HTML-Dashboard in einer einzigen Datei mit 52 Widgets (47 über kostenlose öffentliche APIs plus 5 lokale Werkzeuge, die offline funktionieren) (Wetter, Weltraum, Kunst, Bücher, Währungen, Passwort-Leak-Prüfung usw.), ohne Konto und ohne eigene Telemetrie. Anders als die Offline-Apps dieser Reihe braucht es Internet, um Daten anzuzeigen. Drei Widgets (Wetter, NASA-Bild, ISS) laden beim Öffnen automatisch, sofern sie nicht in den Einstellungen abgeschaltet werden; jedes andere Widget kontaktiert seine Quelle nur, wenn du seine Schaltfläche drückst, und jede Quelle sieht deine IP-Adresse. Die Daten wurden nur mit simulierten Antworten getestet; Verfügbarkeit und Bedingungen der Drittanbieter-APIs sind nicht geprüft. Lizenz: MIT (siehe LICENSE).
+API fără frontiere ist ein HTML-Dashboard in einer einzigen Datei mit 52 Widgets (47 über kostenlose öffentliche APIs plus 5 lokale Werkzeuge, die offline funktionieren) (Wetter, Weltraum, Kunst, Bücher, Währungen, Passwort-Leak-Prüfung usw.), ohne Konto und ohne eigene Telemetrie. Anders als die Offline-Apps dieser Reihe braucht es Internet, um Daten anzuzeigen. Drei Widgets (Wetter, NASA-Bild, ISS) laden beim Öffnen automatisch, sofern sie nicht in den Einstellungen abgeschaltet werden; jedes andere Widget kontaktiert seine Quelle nur, wenn du seine Schaltfläche drückst, und jede Quelle sieht deine IP-Adresse. Die Daten wurden nur mit simulierten Antworten getestet; Verfügbarkeit und Bedingungen der Drittanbieter-APIs sind nicht geprüft. Lizenz: Apache-2.0 (siehe LICENSE).

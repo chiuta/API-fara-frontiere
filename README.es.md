@@ -98,7 +98,7 @@ Descarga `index.html` y ábrelo en el navegador. La interfaz arranca sin interne
 
 ## Licencia
 
-MIT — véase el archivo LICENSE.
+Apache-2.0 — véase el archivo LICENSE.
 
 ## Autor
 
@@ -106,4 +106,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-API fără frontiere es un panel HTML en un único archivo con 52 widgets (47 sobre API públicas gratuitas más 5 herramientas locales que funcionan sin conexión) (tiempo, espacio, arte, libros, divisas, comprobación de filtración de contraseñas, etc.), sin cuenta y sin telemetría propia. A diferencia de las aplicaciones sin conexión de esta serie, necesita internet para mostrar datos. Tres widgets (tiempo, imagen de la NASA, ISS) se cargan automáticamente al abrir salvo que se desactiven en Ajustes; todos los demás widgets contactan con su fuente solo cuando pulsas su botón, y cada fuente ve tu dirección IP. Los datos se probaron solo con respuestas simuladas; la disponibilidad y las condiciones de las API de terceros no están verificadas. Licencia: MIT (véase LICENSE).
+API fără frontiere es un panel HTML en un único archivo con 52 widgets (47 sobre API públicas gratuitas más 5 herramientas locales que funcionan sin conexión) (tiempo, espacio, arte, libros, divisas, comprobación de filtración de contraseñas, etc.), sin cuenta y sin telemetría propia. A diferencia de las aplicaciones sin conexión de esta serie, necesita internet para mostrar datos. Tres widgets (tiempo, imagen de la NASA, ISS) se cargan automáticamente al abrir salvo que se desactiven en Ajustes; todos los demás widgets contactan con su fuente solo cuando pulsas su botón, y cada fuente ve tu dirección IP. Los datos se probaron solo con respuestas simuladas; la disponibilidad y las condiciones de las API de terceros no están verificadas. Licencia: Apache-2.0 (véase LICENSE).

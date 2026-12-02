@@ -98,7 +98,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. L'interface démarre
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
@@ -106,4 +106,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-API fără frontiere est un tableau de bord HTML en un seul fichier de 52 widgets (47 sur des API publiques gratuites plus 5 outils locaux qui fonctionnent hors ligne) (météo, espace, art, livres, devises, vérification de fuite de mot de passe, etc.), sans compte et sans télémétrie propre. Contrairement aux applications hors ligne de cette série, il a besoin d'internet pour afficher des données. Trois widgets (météo, image NASA, ISS) se chargent automatiquement à l'ouverture sauf désactivation dans les Paramètres ; tous les autres widgets ne contactent leur source que lorsque vous appuyez sur leur bouton, et chaque source voit votre adresse IP. Les données n'ont été testées qu'avec des réponses simulées ; la disponibilité et les conditions des API tierces ne sont pas vérifiées. Licence : MIT (voir LICENSE).
+API fără frontiere est un tableau de bord HTML en un seul fichier de 52 widgets (47 sur des API publiques gratuites plus 5 outils locaux qui fonctionnent hors ligne) (météo, espace, art, livres, devises, vérification de fuite de mot de passe, etc.), sans compte et sans télémétrie propre. Contrairement aux applications hors ligne de cette série, il a besoin d'internet pour afficher des données. Trois widgets (météo, image NASA, ISS) se chargent automatiquement à l'ouverture sauf désactivation dans les Paramètres ; tous les autres widgets ne contactent leur source que lorsque vous appuyez sur leur bouton, et chaque source voit votre adresse IP. Les données n'ont été testées qu'avec des réponses simulées ; la disponibilité et les conditions des API tierces ne sont pas vérifiées. Licence : Apache-2.0 (voir LICENSE).

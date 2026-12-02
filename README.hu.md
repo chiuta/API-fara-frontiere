@@ -98,7 +98,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben. A felület in
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
@@ -106,4 +106,4 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Az API fără frontiere egyetlen fájlból álló HTML-irányítópult 52 widgettel (47 ingyenes nyilvános API-ra épül, plusz 5 helyi eszköz, amely offline is működik) (időjárás, világűr, művészet, könyvek, valuták, jelszóvédelmi kiszivárgás-ellenőrzés stb.), fiók és saját telemetria nélkül. A sorozat offline alkalmazásaival ellentétben internetet igényel az adatok megjelenítéséhez. Három widget (időjárás, NASA-kép, ISS) megnyitáskor automatikusan betöltődik, hacsak a Beállításokban ki nem kapcsolják; minden más widget csak a gombjának megnyomásakor keresi meg a forrását, és minden forrás látja az IP-címedet. Az adatokat csak szimulált válaszokkal tesztelték; a külső API-k elérhetősége és feltételei nincsenek ellenőrizve. Licenc: MIT (lásd LICENSE).
+Az API fără frontiere egyetlen fájlból álló HTML-irányítópult 52 widgettel (47 ingyenes nyilvános API-ra épül, plusz 5 helyi eszköz, amely offline is működik) (időjárás, világűr, művészet, könyvek, valuták, jelszóvédelmi kiszivárgás-ellenőrzés stb.), fiók és saját telemetria nélkül. A sorozat offline alkalmazásaival ellentétben internetet igényel az adatok megjelenítéséhez. Három widget (időjárás, NASA-kép, ISS) megnyitáskor automatikusan betöltődik, hacsak a Beállításokban ki nem kapcsolják; minden más widget csak a gombjának megnyomásakor keresi meg a forrását, és minden forrás látja az IP-címedet. Az adatokat csak szimulált válaszokkal tesztelték; a külső API-k elérhetősége és feltételei nincsenek ellenőrizve. Licenc: Apache-2.0 (lásd LICENSE).

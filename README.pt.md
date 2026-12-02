@@ -98,7 +98,7 @@ Transfira `index.html` e abra-o no navegador. A interface arranca sem internet, 
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE.
+Apache-2.0 — ver o ficheiro LICENSE.
 
 ## Autor
 
@@ -106,4 +106,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-API fără frontiere é um painel HTML num único ficheiro com 52 widgets (47 sobre APIs públicas gratuitas mais 5 ferramentas locais que funcionam offline) (meteorologia, espaço, arte, livros, moedas, verificação de fuga de palavras-passe, etc.), sem conta e sem telemetria própria. Ao contrário das aplicações offline desta série, precisa de internet para apresentar dados. Três widgets (meteorologia, imagem da NASA, ISS) carregam automaticamente ao abrir, salvo se forem desativados nas Definições; todos os outros widgets só contactam a respetiva fonte quando prime o seu botão, e cada fonte vê o seu endereço IP. Os dados foram testados apenas com respostas simuladas; a disponibilidade e as condições das APIs de terceiros não estão verificadas. Licença: MIT (ver LICENSE).
+API fără frontiere é um painel HTML num único ficheiro com 52 widgets (47 sobre APIs públicas gratuitas mais 5 ferramentas locais que funcionam offline) (meteorologia, espaço, arte, livros, moedas, verificação de fuga de palavras-passe, etc.), sem conta e sem telemetria própria. Ao contrário das aplicações offline desta série, precisa de internet para apresentar dados. Três widgets (meteorologia, imagem da NASA, ISS) carregam automaticamente ao abrir, salvo se forem desativados nas Definições; todos os outros widgets só contactam a respetiva fonte quando prime o seu botão, e cada fonte vê o seu endereço IP. Os dados foram testados apenas com respostas simuladas; a disponibilidade e as condições das APIs de terceiros não estão verificadas. Licença: Apache-2.0 (ver LICENSE).

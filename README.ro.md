@@ -103,7 +103,7 @@ Descarcă `index.html` și deschide-l în browser. Interfața pornește fără i
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Autor
 
@@ -111,4 +111,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-API fără frontiere este un panou într-un singur fișier HTML cu 52 de widgeturi (47 peste API-uri publice gratuite plus 5 instrumente locale care funcționează offline) (meteo, spațiu, artă, cărți, curs valutar, verificarea parolelor compromise etc.), fără cont și fără telemetrie proprie. Spre deosebire de aplicațiile offline din această serie, are nevoie de internet pentru a afișa date. Trei widgeturi (meteo, imaginea NASA, ISS) se încarcă automat la deschidere, dacă nu sunt dezactivate în Setări; fiecare alt widget contactează sursa doar când apeși butonul său, iar fiecare sursă îți vede adresa IP. Datele au fost testate doar cu răspunsuri simulate; disponibilitatea și termenii API-urilor terților nu sunt verificate. Licență: MIT (vezi LICENSE).
+API fără frontiere este un panou într-un singur fișier HTML cu 52 de widgeturi (47 peste API-uri publice gratuite plus 5 instrumente locale care funcționează offline) (meteo, spațiu, artă, cărți, curs valutar, verificarea parolelor compromise etc.), fără cont și fără telemetrie proprie. Spre deosebire de aplicațiile offline din această serie, are nevoie de internet pentru a afișa date. Trei widgeturi (meteo, imaginea NASA, ISS) se încarcă automat la deschidere, dacă nu sunt dezactivate în Setări; fiecare alt widget contactează sursa doar când apeși butonul său, iar fiecare sursă îți vede adresa IP. Datele au fost testate doar cu răspunsuri simulate; disponibilitatea și termenii API-urilor terților nu sunt verificate. Licență: Apache-2.0 (vezi LICENSE).
