@@ -428,8 +428,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 923626,
-  "sha256": "e44563e8e2563bfe362f7866a34d2dd6e6a59331bed9cf72efa3b440cea8c9d3",
+  "sizeBytes": 924464,
+  "sha256": "a4f48d800a75c01b9102d996be9c3850712d58b8c27212c0b81e7a8e0464fa91",
   "csp": {
     "present": true,
     "directives": {
@@ -483,7 +483,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
