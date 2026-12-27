@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "api-fara-frontiere",
   "name": "API fără frontiere — stație de recepție",
-  "version": "2.2.0",
-  "updated": "2026-12-26",
+  "version": "2.2.1",
+  "updated": "2026-12-27",
   "description": "Un singur fișier HTML, zeci de semnale din lumea largă: API-uri publice, fără cont, fără telemetrie, fără server propriu.",
   "egress": [
     {
@@ -428,8 +428,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 964249,
-  "sha256": "5a47b52eb2d2642b45b36d3bebe86a2e0fa65ea43f4ca5bf794466350a95b023",
+  "sizeBytes": 965008,
+  "sha256": "ecea72f4065744912a091b82a7f636654bbb77e751eb5c9684179997afc0e3f1",
   "csp": {
     "present": true,
     "directives": {
@@ -484,7 +484,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
